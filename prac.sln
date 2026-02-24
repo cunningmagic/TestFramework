@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36327.8
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "prac", "prac\prac.csproj", "{774B59CF-CB91-4469-9081-FED75A27D6F5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Objectmodel", "Objectmodel\Objectmodel.csproj", "{2F743B6F-D16A-4C14-B8AE-1F0340554DFC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SeleniumLayer", "SeleniumLayer\SeleniumLayer.csproj", "{DE2DED59-A0A6-46B3-8C06-519E32E99076}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{774B59CF-CB91-4469-9081-FED75A27D6F5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{774B59CF-CB91-4469-9081-FED75A27D6F5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{774B59CF-CB91-4469-9081-FED75A27D6F5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{774B59CF-CB91-4469-9081-FED75A27D6F5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2F743B6F-D16A-4C14-B8AE-1F0340554DFC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2F743B6F-D16A-4C14-B8AE-1F0340554DFC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2F743B6F-D16A-4C14-B8AE-1F0340554DFC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2F743B6F-D16A-4C14-B8AE-1F0340554DFC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DE2DED59-A0A6-46B3-8C06-519E32E99076}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DE2DED59-A0A6-46B3-8C06-519E32E99076}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DE2DED59-A0A6-46B3-8C06-519E32E99076}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DE2DED59-A0A6-46B3-8C06-519E32E99076}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {051EFC09-3A6F-4F1A-B1BB-A03F85251FF2}
+	EndGlobalSection
+EndGlobal

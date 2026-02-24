@@ -1,0 +1,12 @@
+C:\Users\RahulDangra\source\repos\prac\SeleniumLayer\bin\Debug\net8.0\SeleniumLayer.deps.json
+C:\Users\RahulDangra\source\repos\prac\SeleniumLayer\bin\Debug\net8.0\SeleniumLayer.dll
+C:\Users\RahulDangra\source\repos\prac\SeleniumLayer\bin\Debug\net8.0\SeleniumLayer.pdb
+C:\Users\RahulDangra\source\repos\prac\SeleniumLayer\obj\Debug\net8.0\SeleniumLayer.csproj.AssemblyReference.cache
+C:\Users\RahulDangra\source\repos\prac\SeleniumLayer\obj\Debug\net8.0\SeleniumLayer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\RahulDangra\source\repos\prac\SeleniumLayer\obj\Debug\net8.0\SeleniumLayer.AssemblyInfoInputs.cache
+C:\Users\RahulDangra\source\repos\prac\SeleniumLayer\obj\Debug\net8.0\SeleniumLayer.AssemblyInfo.cs
+C:\Users\RahulDangra\source\repos\prac\SeleniumLayer\obj\Debug\net8.0\SeleniumLayer.csproj.CoreCompileInputs.cache
+C:\Users\RahulDangra\source\repos\prac\SeleniumLayer\obj\Debug\net8.0\SeleniumLayer.dll
+C:\Users\RahulDangra\source\repos\prac\SeleniumLayer\obj\Debug\net8.0\refint\SeleniumLayer.dll
+C:\Users\RahulDangra\source\repos\prac\SeleniumLayer\obj\Debug\net8.0\SeleniumLayer.pdb
+C:\Users\RahulDangra\source\repos\prac\SeleniumLayer\obj\Debug\net8.0\ref\SeleniumLayer.dll

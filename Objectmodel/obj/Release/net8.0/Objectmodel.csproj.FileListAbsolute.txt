@@ -1,0 +1,15 @@
+C:\Users\RahulDangra\source\repos\prac\Objectmodel\bin\Release\net8.0\Objectmodel.deps.json
+C:\Users\RahulDangra\source\repos\prac\Objectmodel\bin\Release\net8.0\Objectmodel.dll
+C:\Users\RahulDangra\source\repos\prac\Objectmodel\bin\Release\net8.0\Objectmodel.pdb
+C:\Users\RahulDangra\source\repos\prac\Objectmodel\bin\Release\net8.0\SeleniumLayer.dll
+C:\Users\RahulDangra\source\repos\prac\Objectmodel\bin\Release\net8.0\SeleniumLayer.pdb
+C:\Users\RahulDangra\source\repos\prac\Objectmodel\obj\Release\net8.0\Objectmodel.csproj.AssemblyReference.cache
+C:\Users\RahulDangra\source\repos\prac\Objectmodel\obj\Release\net8.0\Objectmodel.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\RahulDangra\source\repos\prac\Objectmodel\obj\Release\net8.0\Objectmodel.AssemblyInfoInputs.cache
+C:\Users\RahulDangra\source\repos\prac\Objectmodel\obj\Release\net8.0\Objectmodel.AssemblyInfo.cs
+C:\Users\RahulDangra\source\repos\prac\Objectmodel\obj\Release\net8.0\Objectmodel.csproj.CoreCompileInputs.cache
+C:\Users\RahulDangra\source\repos\prac\Objectmodel\obj\Release\net8.0\Objectmo.5BBABCC2.Up2Date
+C:\Users\RahulDangra\source\repos\prac\Objectmodel\obj\Release\net8.0\Objectmodel.dll
+C:\Users\RahulDangra\source\repos\prac\Objectmodel\obj\Release\net8.0\refint\Objectmodel.dll
+C:\Users\RahulDangra\source\repos\prac\Objectmodel\obj\Release\net8.0\Objectmodel.pdb
+C:\Users\RahulDangra\source\repos\prac\Objectmodel\obj\Release\net8.0\ref\Objectmodel.dll
